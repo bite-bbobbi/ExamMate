@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Results | ExamMate</title><link rel="stylesheet" href="styles.css" /><script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">E</span> ExamMate</a><nav><a href="index.html">Home</a></nav></header>
+  <main class="results-main">
+    <section class="results-hero">
+      <span class="eyebrow">PRACTICE SESSION COMPLETE</span>
+      <h1 id="result-heading">Great effort!</h1>
+      <p>Every practice session is a step toward stronger understanding.</p>
+      <div class="score-card">
+        <div class="score-ring" id="score-ring"><div><strong id="score-percent">0%</strong><small>ACCURACY</small></div></div>
+        <div class="score-details"><span class="score-label">YOUR SCORE</span><div class="score-number"><strong id="score-value">0</strong><span id="score-total">/ 5</span></div><div class="score-stats"><span><i class="stat-dot correct-dot"></i><b id="correct-count">0</b> Correct</span><span><i class="stat-dot wrong-dot"></i><b id="incorrect-count">0</b> Incorrect</span></div></div>
+      </div>
+    </section>
+    <section class="review-section">
+      <div class="section-heading"><div><span class="eyebrow">LEARN FROM YOUR ANSWERS</span><h2>Answer review</h2><p class="review-subtitle">Review the explanations and strengthen your understanding.</p></div><span class="step-label" id="review-count">0 QUESTIONS</span></div>
+      <div id="review-list" class="review-list"></div>
+      <div class="results-actions"><button class="secondary-button" id="retry-wrong" type="button">Retry wrong answers</button><button class="primary-button" id="retry-all" type="button">Try another quiz <span>→</span></button></div>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="index.html"><span class="brand-mark">E</span> ExamMate</a><span>Learn with purpose. Improve with practice.</span><span>© 2026 ExamMate</span></footer>
+</body>
+</html>

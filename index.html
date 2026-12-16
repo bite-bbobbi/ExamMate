@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ExamMate helps students prepare for exams with interactive quizzes and instant feedback." />
+  <title>ExamMate | Study smarter</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="ExamMate home"><span class="brand-mark">E</span> ExamMate</a>
+    <nav aria-label="Main navigation"><a class="active" href="index.html">Home</a><a href="#how-it-works">How it works</a></nav>
+  </header>
+
+  <main class="home-main">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">YOUR PERSONAL STUDY PARTNER</span>
+        <h1>Prepare smarter.<br><span>Perform better.</span></h1>
+        <p>Build confidence before your next exam with focused practice, instant feedback, and clear explanations.</p>
+        <div class="hero-note"><span class="note-icon">✦</span> Start with Chemistry. More subjects coming soon.</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="floating-card card-top"><span>✦</span><div><b>Keep learning</b><small>One question at a time</small></div></div>
+        <div class="book-illustration"><div class="book-spine"></div><div class="book-page"><span>H₂O</span><i>CHEMISTRY</i><div class="book-lines"></div></div></div>
+        <div class="floating-card card-bottom"><span class="check-icon">✓</span><div><b>Instant feedback</b><small>Learn from every answer</small></div></div>
+      </div>
+    </section>
+
+    <section class="setup-section" aria-labelledby="setup-title">
+      <div class="section-heading"><div><span class="eyebrow">LET'S GET STARTED</span><h2 id="setup-title">Set up your practice</h2></div><span class="step-label">01 <span>/ 03</span></span></div>
+      <div class="setup-grid">
+        <div class="setup-card subject-card">
+          <div class="card-heading"><span class="number">01</span><div><h3>Choose a subject</h3><p>Select what you want to study today.</p></div></div>
+          <button class="subject-option selected" type="button" aria-pressed="true">
+            <span class="subject-icon">⚗</span><span class="subject-text"><b>Chemistry</b><small>General &amp; foundational chemistry</small></span><span class="selected-check">✓</span>
+          </button>
+          <div class="coming-soon"><span>＋</span> Physics, Mathematics and more coming soon</div>
+        </div>
+        <div class="setup-card">
+          <div class="card-heading"><span class="number">02</span><div><h3>Choose difficulty</h3><p>Match the challenge to your level.</p></div></div>
+          <div class="choice-group" id="difficulty-options">
+            <button class="choice selected" data-value="Easy" aria-pressed="true" type="button"><span class="choice-dot"></span><b>Easy</b><small>Build foundations</small></button>
+            <button class="choice" data-value="Medium" aria-pressed="false" type="button"><span class="choice-dot"></span><b>Medium</b><small>Test your knowledge</small></button>
+            <button class="choice" data-value="Hard" aria-pressed="false" type="button"><span class="choice-dot"></span><b>Hard</b><small>Challenge yourself</small></button>
+          </div>
+        </div>
+        <div class="setup-card count-card">
+          <div class="card-heading"><span class="number">03</span><div><h3>Number of questions</h3><p>Choose your practice length.</p></div></div>
+          <div class="count-options" id="count-options">
+            <button class="count-option selected" data-value="5" aria-pressed="true" type="button"><b>05</b><small>Quick</small></button>
+            <button class="count-option" data-value="10" aria-pressed="false" type="button"><b>10</b><small>Standard</small></button>
+            <button class="count-option" data-value="20" aria-pressed="false" type="button"><b>20</b><small>Deep dive</small></button>
+          </div>
+          <button class="primary-button start-button" id="start-quiz">Start quiz <span>→</span></button>
+          <p class="privacy-note">No sign-up required. Your practice starts right away.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-section" id="how-it-works">
+      <div class="section-heading"><div><span class="eyebrow">SIMPLE BY DESIGN</span><h2>How ExamMate works</h2></div></div>
+      <div class="how-grid">
+        <article><span class="how-icon">01</span><h3>Choose your practice</h3><p>Select a subject, difficulty, and the number of questions.</p></article>
+        <article><span class="how-icon">02</span><h3>Answer and learn</h3><p>Work through multiple-choice questions at your own pace.</p></article>
+        <article><span class="how-icon">03</span><h3>Review your results</h3><p>See your score and understand every mistake with explanations.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="index.html"><span class="brand-mark">E</span> ExamMate</a><span>Learn with purpose. Improve with practice.</span><span>© 2026 ExamMate</span></footer>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Take a Quiz | ExamMate</title><link rel="stylesheet" href="styles.css" /><script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">E</span> ExamMate</a><nav><a href="index.html">Exit quiz</a></nav></header>
+  <main class="quiz-main">
+    <div class="quiz-topline"><a class="back-link" href="index.html">← Back to setup</a><span class="quiz-subject"><span>⚗</span> Chemistry <i id="quiz-difficulty">Easy</i></span></div>
+    <section class="quiz-panel">
+      <div class="quiz-progress-row"><span class="eyebrow">YOUR PRACTICE SESSION</span><span class="question-count" id="question-count">QUESTION 1 OF 5</span></div>
+      <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+      <div class="question-area">
+        <div class="question-meta"><span id="question-topic">GENERAL CHEMISTRY</span><span id="question-points">1 POINT</span></div>
+        <h1 id="question-text">Loading your question...</h1>
+        <p class="instruction">Choose the best answer from the options below.</p>
+        <div class="answers" id="answer-options"></div>
+      </div>
+      <div class="quiz-controls"><button class="text-button" id="previous-button" type="button">← Previous</button><span class="autosave-note">Your answer is saved as you go</span><button class="primary-button next-button" id="next-button" type="button">Next question <span>→</span></button><button class="primary-button next-button" id="submit-button" type="button" hidden>Submit quiz <span>✓</span></button></div>
+    </section>
+    <p class="quiz-help">Take your time. You can move back to change your answers before submitting.</p>
+  </main>
+  <footer><a class="brand footer-brand" href="index.html"><span class="brand-mark">E</span> ExamMate</a><span>Learn with purpose. Improve with practice.</span><span>© 2026 ExamMate</span></footer>
+</body>
+</html>
